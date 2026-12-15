@@ -260,3 +260,23 @@ date,state,cams,live_now,stale_now,dead_now,live_now_pct,checks_14d,live_checks_
 2026-12-07,UT,2107,2022,1,84,96,146714,134009,1555,10503,647,91.7,clean,
 2026-12-07,WA,2038,1887,9,142,92.6,158878,142338,1994,10028,4518,92.2,clean,
 2026-12-07,WI,498,470,4,24,94.4,27371,24440,785,2143,3,89.3,clean,
+2026-12-15,AZ,644,492,69,83,76.4,54651,45012,2309,7302,28,82.4,manual,manual: snapshot taken off the weekly schedule
+2026-12-15,CA,3453,2680,9,764,77.6,311889,243948,3666,63981,294,78.3,manual,manual: snapshot taken off the weekly schedule
+2026-12-15,CO,1136,1114,17,5,98.1,249778,240735,2231,6804,8,96.4,manual,manual: snapshot taken off the weekly schedule
+2026-12-15,GA,4331,3534,5,792,81.6,282495,185701,21825,74621,348,65.8,manual,manual: snapshot taken off the weekly schedule; caveat: see exclusions.json
+2026-12-15,IA,1241,1092,2,147,88,74495,58759,1630,2994,11112,92.7,manual,manual: snapshot taken off the weekly schedule
+2026-12-15,ID,445,432,4,9,97.1,37411,35695,752,899,65,95.6,manual,manual: snapshot taken off the weekly schedule
+2026-12-15,IN,786,728,3,55,92.6,59306,44511,7016,7769,10,75.1,manual,manual: snapshot taken off the weekly schedule
+2026-12-15,KS,425,395,0,30,92.9,27616,23044,461,3286,825,86,manual,manual: snapshot taken off the weekly schedule
+2026-12-15,MA,313,159,8,146,50.8,57030,44221,2338,10467,4,77.5,manual,manual: snapshot taken off the weekly schedule
+2026-12-15,MN,1959,1922,0,37,98.1,105888,98576,2373,4932,7,93.1,manual,manual: snapshot taken off the weekly schedule
+2026-12-15,MO,185,174,0,11,94.1,14997,13460,206,1078,253,91.3,manual,manual: snapshot taken off the weekly schedule
+2026-12-15,MT,430,424,0,6,98.6,37850,35348,792,1703,7,93.4,manual,manual: snapshot taken off the weekly schedule
+2026-12-15,NE,1076,1006,3,67,93.5,72474,53499,3732,9535,5708,80.1,manual,manual: snapshot taken off the weekly schedule
+2026-12-15,NV,651,509,14,128,78.2,72933,46984,4147,21781,21,64.4,manual,manual: snapshot taken off the weekly schedule
+2026-12-15,NY,2886,1530,4,1352,53,218730,137958,10904,59417,10451,66.2,manual,manual: snapshot taken off the weekly schedule
+2026-12-15,SC,801,768,3,30,95.9,58476,53026,1018,4380,52,90.8,manual,manual: snapshot taken off the weekly schedule
+2026-12-15,SD,717,428,276,13,59.7,77686,45432,29059,3188,7,58.5,manual,manual: snapshot taken off the weekly schedule
+2026-12-15,UT,2107,2025,1,81,96.1,145657,130709,2894,11352,702,90.2,manual,manual: snapshot taken off the weekly schedule
+2026-12-15,WA,2039,1877,16,146,92.1,155752,135880,2318,12670,4884,90.1,manual,manual: snapshot taken off the weekly schedule
+2026-12-15,WI,498,480,0,18,96.4,27803,24510,772,2515,6,88.2,manual,manual: snapshot taken off the weekly schedule
