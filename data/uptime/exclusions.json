@@ -70,6 +70,13 @@
       "kind": "agency",
       "scope": ["IA"],
       "reason": "Iowa DOT's image server stopped updating its pictures: every file still answered 200 but its Last-Modified time froze. Iowa checks fell to 4 to 12% live an hour, against 80 to 92% in the hours before. Recovered to 98% live from 14:00 UTC on 2026-11-09. Nothing on our side."
+    },
+    {
+      "from": "2026-12-25T15:01:00Z",
+      "to": "2026-12-25T23:59:59Z",
+      "kind": "method",
+      "scope": ["IA", "KS", "MO", "NE", "NY", "WA"],
+      "reason": "A picture the agency's server reports as missing (a 404 or 410, or a redirect to a page that is not a picture) now counts as the camera being down. Before this date such a check counted as a failed check and was left out, so these states' rates read high. Iowa's 14-day rate is about 98% under the old rule and 86% under the new one; Nebraska's about 97% and 91%. Rows whose 14 days include this date mix the two rules."
     }
   ],
   "caveats": [
